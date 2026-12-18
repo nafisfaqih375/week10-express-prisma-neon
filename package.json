@@ -1,0 +1,19 @@
+{
+  "name": "week10-express-prisma-neon",
+  "version": "1.0.0",
+  "description": "Tugas Week 10 - Express + Prisma + Neon PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "prisma": "^6.0.0"
+  }
+}

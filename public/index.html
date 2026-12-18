@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Buku (Prisma + Neon)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Daftar Buku</h1>
+
+    <form id="bookForm">
+      <input type="hidden" id="bookId" />
+      <input type="text" id="titleInput" placeholder="Judul buku" required />
+      <input type="text" id="authorInput" placeholder="Penulis" required />
+      <div class="form-actions">
+        <button type="submit" id="submitBtn">Tambah</button>
+        <button type="button" id="cancelBtn" hidden>Batal</button>
+      </div>
+    </form>
+
+    <p id="statusMsg"></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Judul</th>
+          <th>Penulis</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="bookList"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
