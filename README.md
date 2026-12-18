@@ -55,8 +55,3 @@ npm.cmd start
 - **POST (Tambah data via form):** `![POST](docs/post.png)`
 - **PUT (Edit data via tombol Edit):** `![PUT](docs/put.png)`
 - **DELETE (Hapus data via tombol Hapus):** `![DELETE](docs/delete.png)`
-
-## Catatan Keamanan & Demo
-
-- File `.env` diabaikan oleh `.gitignore` sehingga kredensial Neon tidak ter-upload ke GitHub.
-- Saat demo langsung, siapkan tab `http://localhost:3000` dan tab Neon SQL Editor / Prisma Studio agar transisi sebelum–sesudah perubahan data terlihat jelas.
